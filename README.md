@@ -24,14 +24,14 @@ non-blank screenshot while sampling the foreground to prove no focus steal.
 
 ## Install (as an agent skill)
 
-Clone into your agent's skills directory. Replace `<USERNAME>` with the repo owner.
+Clone into your agent's skills directory (repo: `hr-huang/windows-bg-gui`).
 
 ```bat
 :: pi / any agent that discovers ~/.agents/skills
-git clone https://github.com/<USERNAME>/windows-bg-gui "%USERPROFILE%\.agents\skills\windows-bg-gui"
+git clone https://github.com/hr-huang/windows-bg-gui "%USERPROFILE%\.agents\skills\windows-bg-gui"
 
 :: Claude Code
-git clone https://github.com/<USERNAME>/windows-bg-gui "%USERPROFILE%\.claude\skills\windows-bg-gui"
+git clone https://github.com/hr-huang/windows-bg-gui "%USERPROFILE%\.claude\skills\windows-bg-gui"
 ```
 
 No git? Download the ZIP from the repo page and extract it to the same folder. The skill
@@ -41,7 +41,7 @@ words, including Chinese: 后台操作 / 后台截图 / 不抢前台 / 不抢焦
 ## Install (standalone toolkit)
 
 ```bat
-git clone https://github.com/<USERNAME>/windows-bg-gui
+git clone https://github.com/hr-huang/windows-bg-gui
 cd windows-bg-gui
 ```
 
